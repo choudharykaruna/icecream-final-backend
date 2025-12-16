@@ -16,7 +16,7 @@ app.use(helmet({
   contentSecurityPolicy: {
     useDefaults: true,
     directives: {
-      "frame-ancestors": ["'self'", "https://kulfiwala.in"]
+      "frame-ancestors": ["'self'", "https://kulfiwala.in","https://*.onrender.com"]
     }
   },
   frameguard: false,
@@ -32,6 +32,7 @@ const allowedOrigins = [
   'http://localhost:3000',
   'https://kulfiwala.in',
   'https://www.kulfiwala.in'
+  'https://your-frontend.onrender.com'
 ];
 
 app.use(cors({
@@ -145,7 +146,7 @@ mongoose.connect(process.env.MONGO_URI)
   .then(() => {
     console.log('✅ MongoDB connected');
     app.listen(PORT, () => {
-      console.log(`🚀 Server running at http://localhost:${PORT}`);
+      console.log(`🚀 Server running on port ${PORT}`);
     });
   })
   .catch(err => {
