@@ -32,7 +32,7 @@ const allowedOrigins = [
   'http://localhost:3000',
   'https://kulfiwala.in',
   'https://www.kulfiwala.in',
-  'https://your-frontend.onrender.com'
+  'https://icecreamfinal.onrender.com'
 ];
 
 app.use(cors({
