@@ -4,10 +4,9 @@
   "type": "module",
   "main": "server.js",
   "scripts": {
-   "scripts": {
-  "dev": "nodemon server.js",
-  "start": "node server.js",
-  "test": "echo \"No tests specified\" && exit 0"
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "test": "echo \"No tests specified\" && exit 0"
   },
   "keywords": [],
   "author": "",
@@ -29,6 +28,10 @@
     "multer": "^2.0.1",
     "nodemailer": "^7.0.3",
     "razorpay": "^2.9.6",
-    "resend": "^4.6.0"
+    "resend": "^4.6.0",
+    "twilio": "^5.10.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
   }
 }

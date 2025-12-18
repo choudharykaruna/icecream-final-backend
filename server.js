@@ -31,7 +31,7 @@ const allowedOrigins = [
   'http://localhost:5500',
   'http://localhost:3000',
   'https://kulfiwala.in',
-  'https://www.kulfiwala.in'
+  'https://www.kulfiwala.in',
   'https://your-frontend.onrender.com'
 ];
 
