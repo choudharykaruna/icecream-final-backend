@@ -16,7 +16,7 @@ app.use(helmet({
   contentSecurityPolicy: {
     useDefaults: true,
     directives: {
-      "frame-ancestors": ["'self'", "https://kulfiwala.in","https://*.onrender.com"]
+      "frame-ancestors": ["'self'", "https://kulfiwala.in","https://icecreamfinal.onrender.com"]
     }
   },
   frameguard: false,
