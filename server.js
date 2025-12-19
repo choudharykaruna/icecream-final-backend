@@ -9,6 +9,12 @@ import morgan from 'morgan';
 import helmet from 'helmet';
 
 const app = express();
+app.get("/api/health", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "Backend is healthy 🚀",
+  });
+});
 
 // ----------------- Security Headers -----------------
 app.use(helmet({
